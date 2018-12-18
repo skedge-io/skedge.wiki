@@ -20,8 +20,8 @@ Each individual feature should have it's own branch that will merge into develop
 
 You should do the following before QA/Review/Merging into Develop.
 
-1. Pull the develop branch into your feature branch and resolve any merge conflicts
-1. Do a final check to make sure nothing is broken or out of the ordinary.
+- Pull the develop branch into your feature branch and resolve any merge conflicts
+- Do a final check to make sure nothing is broken or out of the ordinary.
 
 
 **FeatureName Branches off master**
