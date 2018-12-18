@@ -1,6 +1,8 @@
 # Welcome to the Skedge wiki!
 
-This will mainly go over some organizational flow. Skedge uses a continuous delivery system. We develop skedge in short cycles, ensuring that the software can be reliably released at any time and, when releasing the software, doing so manually. It aims at building, testing, and releasing software with greater speed and frequency.
+This wiki defines Skedge's organizational flow.
+
+Skedge uses a continuous delivery system where we develop in short cycles, ensuring that the software can be reliably released at any time and, when releasing the software, doing so manually. It aims at building, testing, and releasing software with greater speed and frequency.
 
 ## Branch system
 
