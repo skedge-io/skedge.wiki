@@ -6,15 +6,15 @@ This will mainly go over some organizational flow.
 
 We will have the following Branches:
 
-- Master
+**Master**
 
 The master branch will be the live version on https://www.skedge.io/
 
-- Develop
+**Develop**
 
 The develop branch will contain feature branches for a specific planned release. The develop branch will merge into master.
 
-- FeatureName
+**FeatureName**
 
 Each individual feature should have it's own branch that will merge into develop.
 
@@ -24,7 +24,7 @@ You should do the following before QA/Review/Merging into Develop.
 1. Do a final check to make sure nothing is broken or out of the ordinary.
 
 
-- FeatureName Branches off master
+**FeatureName Branches off master**
 
 If there's a specific issue that doesn't belong to any specific planned release, please create a branch off of master. 
 
